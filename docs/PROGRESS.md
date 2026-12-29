@@ -1,0 +1,39 @@
+# Progress
+
+Last updated: 2026-12-28
+
+## Current stage
+Planning and documentation. No code has been written.
+
+## Done
+- [x] Defined the problem from my Rameshwaram trip (2026-12-23)
+- [x] Drafted a form to ask other travellers
+- [x] Drafted functional requirements (F01–F11)
+- [x] Drafted non-functional requirements (N01–N09)
+- [x] Drafted the decision log (D01–D06)
+- [x] Drafted the tech stack
+- [x] Drafted the project context, engineering practices and agent instructions
+
+## In progress
+- [ ] Review and approve the drafts
+- [ ] Add the documents to the GitHub repo
+
+## Next
+- [ ] Send the form and aim for at least 20 replies
+- [ ] Talk to a few people who replied
+- [ ] Check what IRCTC, Goibibo, ixigo and ConfirmTkt already offer
+- [ ] Find train timetable data we're allowed to use
+- [ ] Write the architecture and roadmap
+- [ ] Set up the project and record the lint, test and build commands
+
+## Open decisions
+- Approve Python, Django and SQLite?
+- Is traveller login needed in the first version? (Currently left out)
+- Which data source can we use?
+- What is the deadline, and how much time is available?
+
+## Risks
+- The problem is supported by only one experience so far.
+- A suitable data source may not exist.
+- An existing app may already solve this well.
+- The risk rules are untested.
