@@ -26,19 +26,21 @@ Building v1. The F01 search page works, but routes can't be found until F03 and 
 - [ ] Send the form and aim for at least 20 replies
 - [ ] Talk to a few people who replied
 - [ ] Check what IRCTC, Goibibo, ixigo and ConfirmTkt already offer
-- [ ] Find train timetable data we're allowed to use
+- [ ] Enter 10–15 trains for Rameswaram from Trains at a Glance, and check each against current times
+- [ ] Check for a 2027 edition of Trains at a Glance
+- [ ] Find a source for fares and seat status
 - [ ] Write the rest of the architecture (F02–F11)
 - [ ] Write the roadmap
 - [ ] Test the search page on a real phone and with a screen reader
-- [ ] Choose the first destinations (the current stations are samples)
 
 ## Open decisions
 - Is traveller login needed in the first version? (Currently left out)
-- Which data source can we use?
+- Which source can we use for fares and seat status?
 - What is the deadline, and how much time is available?
 
 ## Risks
 - The problem is supported by only one experience so far.
-- A suitable data source may not exist.
+- Timetable data is typed in by hand, so it can contain mistakes or go out of date. South Western Railway lists a new timetable from 2027-01-01.
+- A suitable source for fares and seat status may not exist.
 - An existing app may already solve this well.
 - The risk rules are untested.
