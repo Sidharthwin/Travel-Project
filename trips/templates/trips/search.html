@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-in">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Find another way from Bangalore</title>
+</head>
+<body>
+<main>
+  <h1>Find another way from Bangalore</h1>
+  {% if has_destinations %}
+  <form method="get" action="{% url 'search' %}" novalidate data-search-form>
+    {% for field in form %}
+    <div class="field">
+      {{ field.label_tag }}
+      {{ field }}
+      {{ field.errors }}
+    </div>
+    {% endfor %}
+    <button type="submit">Search</button>
+  </form>
+  <div role="status" data-search-status></div>
+  <section class="results">
+    {% if state == "results" %}
+    <h2>Routes</h2>
+    {% elif state == "none" %}
+    <p>No route found. Try another date.</p>
+    {% elif state == "unavailable" %}
+    <p>Route search isn't available yet.</p>
+    {% elif state == "failed" %}
+    <p>Something went wrong with the search.</p>
+    <form method="get" action="{% url 'search' %}" data-search-form>
+      <input type="hidden" name="destination" value="{{ form.destination.value }}">
+      <input type="hidden" name="date" value="{{ form.date.value }}">
+      <button type="submit">Try again</button>
+    </form>
+    {% endif %}
+  </section>
+  {% else %}
+  <p>No destinations are available yet.</p>
+  {% endif %}
+</main>
+</body>
+</html>
