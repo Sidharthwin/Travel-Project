@@ -16,6 +16,7 @@ Building v1. The F01 search page works, but routes can't be found until F03 and 
 - [x] Approved Python, Django and SQLite (D08, 2026-12-30)
 - [x] Wrote and approved the frontend architecture for F01 (2026-12-30)
 - [x] Built the F01 search page: form, checks, messages and phone layout (2026-12-30)
+- [x] Chose the timetable source and first destination (D09, 2026-12-30)
 
 ## In progress
 - [ ] Review and approve the drafts
