@@ -1,4 +1,5 @@
 import logging
+import traceback
 
 from django.shortcuts import render
 from django.views.decorators.http import require_safe
@@ -27,9 +28,16 @@ def search(request):
         )
     except RouteSearchUnavailable:
         return _show_page(request, form, state="unavailable")
-    except Exception:
-        # The destination and date are left out to protect privacy (N07).
-        logger.exception("Route search failed")
+    except Exception as error:  # noqa: BLE001 - any failure must offer "Try again"
+        # Log where it failed but not the error text, which could contain the
+        # destination or date (N07).
+        place = traceback.extract_tb(error.__traceback__)[-1]
+        logger.error(
+            "Route search failed: %s at %s:%s",
+            type(error).__name__,
+            place.filename,
+            place.lineno,
+        )
         return _show_page(request, form, state="failed", status=500)
     return _show_page(request, form, state="results" if routes else "none")
 

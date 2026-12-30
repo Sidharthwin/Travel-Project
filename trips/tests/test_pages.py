@@ -56,7 +56,10 @@ class PageTests(TestCase):
         self.assertContains(response, "Route search isn't available yet.")
         self.assertNotContains(response, "No route found")
 
-    @patch("trips.views.find_routes", side_effect=RuntimeError("boom"))
+    @patch(
+        "trips.views.find_routes",
+        side_effect=RuntimeError("no path to RMM on 2999-01-01"),
+    )
     def test_failed_search_offers_retry_and_logs_no_search_details(self, _find):
         with self.assertLogs("trips", "ERROR") as logs:
             response = self.search()
@@ -71,6 +74,7 @@ class PageTests(TestCase):
                 status_code=500,
                 html=True,
             )
+        self.assertIn("RuntimeError", logs.output[0])
         self.assertNotIn("RMM", logs.output[0])
         self.assertNotIn("2999", logs.output[0])
 

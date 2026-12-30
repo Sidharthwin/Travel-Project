@@ -80,7 +80,7 @@ The server makes every check, even if the browser has already made it.
 
 - The destination list contains only stations in our data, and leaves out Bangalore.
 - "Today" means today in India (`Asia/Kolkata`), wherever the server is.
-- After an error, the form keeps what the traveller entered.
+- After an error, the form keeps what the traveller entered. The exceptions are a station that isn't in the list and a date that isn't real, because the browser can't display them.
 
 ## Messages
 
