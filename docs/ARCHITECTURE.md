@@ -109,5 +109,4 @@ Until F03 and F04 are built, a valid search says "Route search isn't available y
 - Denied access: not needed, because anyone can search.
 
 ## Still open
-- Which source of train timetable data can we use?
-- Which destinations come first?
+- Where can we get fares and seat status? The timetable source and first destination are settled (see D09 in [decisions](DECISIONS.md)).
