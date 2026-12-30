@@ -1,6 +1,6 @@
 # Architecture
 
-Status: the frontend for F01 (search for a trip) is designed. No code has been written. Other parts will be added as we reach them.
+Status: the search page for F01 is built. Route finding (F03, F04) is not, so a valid search can't show routes yet. Other parts will be added as we reach them.
 
 ## Scope
 **Covered here:** the search page, its checks and its messages (F01), on a phone (N03), with clear failures (N06) and no traveller accounts (N07).
@@ -64,7 +64,7 @@ The destination and date are in the web address, so refresh, back and sharing a 
 | Small script | Show "Searching…" and disable the button after a search starts | Be needed for the search to work |
 | Route search | Take a destination and date, return routes | Know about pages or HTML |
 
-File names will be set when the project is created.
+All of these are in the `trips` folder: `forms.py`, `views.py`, `templates/trips/search.html`, `static/trips/search.css`, `static/trips/search.js` and `route_search.py`. The station list is `Station` in `models.py`. If a page fails for any other reason, `templates/500.html` in the project folder is shown.
 
 ## Checks
 The server makes every check, even if the browser has already made it.

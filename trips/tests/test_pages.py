@@ -1,6 +1,7 @@
 from datetime import date
 from unittest.mock import patch
 
+from django.db import DatabaseError
 from django.test import TestCase
 
 from trips.models import Station
@@ -84,3 +85,11 @@ class PageTests(TestCase):
     def test_html_in_address_is_escaped(self):
         response = self.search(date='"><script>alert(1)</script>')
         self.assertNotContains(response, "<script>alert(1)")
+
+    @patch("trips.views.Station.objects.destinations", side_effect=DatabaseError)
+    def test_other_failures_show_plain_error_page(self, _destinations):
+        self.client.raise_request_exception = False
+        response = self.client.get("/")
+        self.assertContains(
+            response, "Something went wrong. Please try again later.", status_code=500
+        )
