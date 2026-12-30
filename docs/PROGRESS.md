@@ -3,7 +3,7 @@
 Last updated: 2026-12-30
 
 ## Current stage
-Planning and documentation. No code has been written.
+Building v1. The F01 search page works, but routes can't be found until F03 and F04 are built.
 
 ## Done
 - [x] Defined the problem from my Rameshwaram trip (2026-12-23)
@@ -15,6 +15,7 @@ Planning and documentation. No code has been written.
 - [x] Drafted the project context, engineering practices and agent instructions
 - [x] Approved Python, Django and SQLite (D08, 2026-12-30)
 - [x] Wrote and approved the frontend architecture for F01 (2026-12-30)
+- [x] Built the F01 search page: form, checks, messages and phone layout (2026-12-30)
 
 ## In progress
 - [ ] Review and approve the drafts
@@ -27,7 +28,8 @@ Planning and documentation. No code has been written.
 - [ ] Find train timetable data we're allowed to use
 - [ ] Write the rest of the architecture (F02–F11)
 - [ ] Write the roadmap
-- [ ] Set up the project and record the lint, test and build commands
+- [ ] Test the search page on a real phone and with a screen reader
+- [ ] Choose the first destinations (the current stations are samples)
 
 ## Open decisions
 - Is traveller login needed in the first version? (Currently left out)
