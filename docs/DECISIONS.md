@@ -62,3 +62,13 @@
 - Choice and reason: Python, Django, Django templates with plain CSS, and SQLite. It is one project, and form checks and an admin area are included.
 - Consequences: Less to build before the first search page, but pages reload on each search.
 - Revisit when: The app needs live maps, instant updates or a mobile app.
+
+## D09 — Use Trains at a Glance for train times
+- Date and owner: 2026-12-30, Sidharth Mishra
+- Status: accepted
+- Context: Route finding (F03, F04) needs train times that we're allowed to use (N09).
+- Alternatives: RailCore or RailRadar API; DataMeet files from 2016; data.gov.in timetable, last updated in 2018; an unofficial GTFS feed; IRCTC website
+- Choice and reason: Enter trains by hand from the Railway Board's [Trains at a Glance 2026](https://rb.indianrailways.gov.in/show-directorate/preview/2934), starting with Rameswaram and about 10–15 trains. It is official, and it was the only recent source found that clearly allows reuse.
+- Terms: The [copyright policy](https://rb.indianrailways.gov.in/policies/copyright-policy) (read 2026-12-30) allows free reproduction if it is accurate, not misleading and the source is prominently credited. Material marked as a third party's is excluded.
+- Consequences: The app must credit the source. Times are typed by hand and must be checked against current times before a train gets a checked date (N04, F10). The route tables don't include fares or seats, so those show "not available" and "Check on IRCTC" (F06, F03).
+- Revisit when: A 2027 edition appears, the terms change, or an API's terms allow us to store its data.
