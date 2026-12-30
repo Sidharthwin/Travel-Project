@@ -53,3 +53,12 @@
 - Choice and reason: Build a portfolio project and test it before anyone depends on it.
 - Consequences: Lower risk, but fewer real users at first.
 - Revisit when: Route results match official timetables and real running times.
+
+## D08 — Use Django for the whole app
+- Date and owner: 2026-12-30, Sidharth Mishra
+- Status: accepted
+- Context: The app needs a search form, a results page and an admin area, built by one person.
+- Alternatives: FastAPI with React; Next.js (compared in [tech stack](TECH_STACK.md))
+- Choice and reason: Python, Django, Django templates with plain CSS, and SQLite. It is one project, and form checks and an admin area are included.
+- Consequences: Less to build before the first search page, but pages reload on each search.
+- Revisit when: The app needs live maps, instant updates or a mobile app.

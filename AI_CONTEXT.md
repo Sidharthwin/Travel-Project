@@ -1,8 +1,8 @@
 # Project context
 - Users and problem: Travellers who find the direct train full don't know another way to reach their destination, or fear getting stuck if they change trains.
 - First release: Enter a destination, date and budget from Bangalore, then compare one-change train routes with their cost, travel time, risk label and backup plan.
-- Approved technologies: None yet. Python, Django and SQLite are proposed (see [tech stack](docs/TECH_STACK.md) and [decisions](docs/DECISIONS.md)).
-- Current task: Review the project documents for contradictions. Do not implement features.
+- Approved technologies: Python, Django, Django templates with plain CSS, and SQLite (see [tech stack](docs/TECH_STACK.md) and [decisions](docs/DECISIONS.md)).
+- Current task: Build the F01 search page described in [architecture](docs/ARCHITECTURE.md). Route finding (F03, F04) comes later.
 - Out of scope: Booking and payments, traveller login, live seat and delay data, bus and cab legs, more than one train change, a separate mobile app.
 - Open question: Which source of train timetable and seat data are we allowed to use?
 
