@@ -1,0 +1,3 @@
+[lint]
+# Django sets options such as fixtures and migration operations as plain class lists.
+ignore = ["RUF012"]

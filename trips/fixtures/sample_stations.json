@@ -1,0 +1,38 @@
+[
+  {
+    "model": "trips.station",
+    "pk": 1,
+    "fields": {
+      "code": "SBC",
+      "name": "KSR Bengaluru",
+      "is_bangalore": true
+    }
+  },
+  {
+    "model": "trips.station",
+    "pk": 2,
+    "fields": {
+      "code": "MAS",
+      "name": "Chennai Central",
+      "is_bangalore": false
+    }
+  },
+  {
+    "model": "trips.station",
+    "pk": 3,
+    "fields": {
+      "code": "MYS",
+      "name": "Mysuru",
+      "is_bangalore": false
+    }
+  },
+  {
+    "model": "trips.station",
+    "pk": 4,
+    "fields": {
+      "code": "RMM",
+      "name": "Rameswaram",
+      "is_bangalore": false
+    }
+  }
+]

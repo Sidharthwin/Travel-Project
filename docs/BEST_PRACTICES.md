@@ -34,6 +34,15 @@ Also test changes that cross midnight, and both ends of the 11 pm to 5 am risk w
 - Check that no secrets are included.
 
 ## Verification
-No code is configured yet. For now, check that document links work, scope matches across documents and nothing contradicts.
+Set up the project first (see [README](../README.md)), then run:
 
-Add the real lint, test and build commands here after project setup, once each one has run successfully.
+| Check | Command |
+|---|---|
+| Tests | `python manage.py test` |
+| Lint | `ruff check .` |
+| Django settings | `python manage.py check` |
+| Missing migrations | `python manage.py makemigrations --check` |
+
+There is no build step. After changing a page, also look at it in a browser at 360 px wide.
+
+For documents, check that links work, scope matches and nothing contradicts.
